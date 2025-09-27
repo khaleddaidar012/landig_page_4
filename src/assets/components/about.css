@@ -1,0 +1,156 @@
+.about-section-container {
+  margin-top: 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  gap: 2rem;
+}
+/* يا شات شايفني*/
+
+
+.about-background-image-container {
+  position: relative;
+  width: 300px;   /* كبرت الكونتينر شوية */
+  flex-shrink: 0;
+  margin-left: -50px; /* حركته شمال */
+}
+
+.about-background-image-container .second{
+  max-width: 160%; /* خليتها تكبر أكتر */
+  height: auto;
+  object-fit: contain;
+  transform: translateX(-120px); /* تزحلق شمال */
+}
+/* النص */
+.about-section-text-container {
+  flex: 1;
+}
+
+.primary-subheading {
+  color: #f54748;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.primary-heading {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+}
+
+.primary-text {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+/* الأزرار */
+.about-buttons-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.secondary-button {
+  background: #f54748;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.secondary-button:hover {
+  background: #d63c3c;
+}
+
+.watch-video-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 2px solid #f54748;
+  color: #f54748;
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.watch-video-button:hover {
+  background: #f54748;
+  color: #fff;
+}
+
+/* 📱 Responsive Styles */
+@media (max-width: 1000px) {
+  .primary-heading {
+    font-size: 2.2rem;
+  }
+  .primary-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .about-section-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 5rem;
+  }
+
+  .about-background-image-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+
+  .about-background-image-container img {
+    max-width: 300px;
+  }
+
+  .about-section-text-container {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about-buttons-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .watch-video-button {
+    margin-top: 1rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .secondary-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 800px) {
+  .about-background-image-container {
+    display: none; /* اخفي الباكجروند على الموبايل عشان يبقى أنضف */
+  }
+
+  .primary-heading {
+    font-size: 1.8rem;
+  }
+
+  .primary-text {
+    font-size: 0.9rem;
+    max-width: 90%;
+  }
+}
